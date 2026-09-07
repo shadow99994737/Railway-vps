@@ -5,8 +5,8 @@ set -e
 # HARDCODED LOGIN DETAILS
 # ==============================
 
-SSH_USER="shadow"
-SSH_PASSWORD="SHADOW@01"
+SSH_USER="villagee"
+SSH_PASSWORD="VILLAGEE@121"
 
 # ==============================
 # CREATE SSH USER
